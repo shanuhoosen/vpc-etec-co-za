@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0c">
+<title>Electric Conversion Kits for Motorbikes &amp; Quads | ETEC</title>
+<meta name="description" content="ETEC electric conversion kits: a 3 kW motorcycle kit with lithium battery from R 89 160 and a differential kit from R 75 000, including VAT.">
+<meta name="author" content="ETEC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Electric Conversion Kits for Motorbikes &amp; Quads | ETEC">
+<meta property="og:description" content="ETEC electric conversion kits: a 3 kW motorcycle kit with lithium battery from R 89 160 and a differential kit from R 75 000, including VAT.">
+<meta property="og:image" content="./assets/hero-veld.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: {DEFAULT:'#ff5f20', 400:'#ff7d48', 500:'#ff5f20', 600:'#e04a0f', 700:'#b93c0a'},
+        ink:   {DEFAULT:'#0b0b0c', 800:'#151517', 700:'#232326', 600:'#34343a'},
+        ember: '#b93c0a',
+        paper: '#f6f3ec',
+        sand:  '#ebe2cf',
+        line:  '#ddd4c2',
+        smoke: '#3f3c38'
+      },
+      fontFamily: {
+        display: ['Jost', '"Century Gothic"', 'system-ui', 'sans-serif'],
+        sans:    ['Figtree', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family:Figtree, system-ui, sans-serif; color:#1b1b1d; background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4,.font-display { font-family:Jost, "Century Gothic", system-ui, sans-serif; letter-spacing:-.015em; }
+  img { max-width:100%; height:auto; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(28px) } to { opacity:1; transform:translateY(0) } }
+  @keyframes scan { 0% { transform:translateX(0); opacity:0 } 8% { opacity:1 } 92% { opacity:1 } 100% { transform:translateX(var(--scan,1000px)); opacity:0 } }
+  @keyframes ringflow { to { stroke-dashoffset:-251.3 } }
+  @keyframes dashrun { to { background-position:24px 0 } }
+  @keyframes scrollDot { 0% { transform:translateY(0); opacity:1 } 80% { transform:translateY(14px); opacity:0 } 100% { opacity:0 } }
+  .fade-up { animation:fadeUp .7s cubic-bezier(.23,1,.32,1) both; }
+  .d1 { animation-delay:.06s } .d2 { animation-delay:.16s } .d3 { animation-delay:.28s } .d4 { animation-delay:.4s }
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity .5s cubic-bezier(.23,1,.32,1), transform .5s cubic-bezier(.23,1,.32,1); }
+  .reveal.in { opacity:1; transform:none; }
+  .reveal.r2 { transition-delay:.08s } .reveal.r3 { transition-delay:.16s }
+
+  .hl-d { color:#ff5f20; }   /* emphasis on ink */
+  .hl { color:#b93c0a; }     /* emphasis on light */
+
+  /* Signature motif: the drafting grid behind ETEC's own dimension drawings (white line art, orange dimensions) */
+  .bp { background-image:linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(rgba(255,95,32,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(255,95,32,.09) 1px, transparent 1px); background-size:24px 24px, 24px 24px, 120px 120px, 120px 120px; -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,.35)); mask-image:linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,.35)); }
+  .hero-bg { background-image:url('./assets/hero-veld.jpg'); background-size:cover; background-position:center 60%; background-attachment:fixed; }
+  .hero-overlay { background:linear-gradient(100deg, rgba(11,11,12,.97) 0%, rgba(11,11,12,.94) 45%, rgba(11,11,12,.86) 75%, rgba(11,11,12,.8) 100%); }
+  @media (max-width:768px) { .hero-bg { background-attachment:scroll; } }
+
+  /* Blueprint frame: the drawing wipes in behind an orange scan line (the page's one authored motion) */
+  .bp-frame { position:relative; background:#000; border:1px solid rgba(255,95,32,.45); border-radius:20px; overflow:hidden; box-shadow:0 30px 70px -30px rgba(0,0,0,.9); }
+  .bp-frame img { display:block; width:100%; height:auto; clip-path:inset(0 100% 0 0); transition:clip-path 1.1s cubic-bezier(.23,1,.32,1); }
+  .bp-frame.go img { clip-path:inset(0 0 0 0); }
+  .bp-scan { position:absolute; top:0; bottom:0; left:0; width:2px; background:#ff5f20; box-shadow:0 0 18px 2px rgba(255,95,32,.7); opacity:0; pointer-events:none; }
+  .bp-frame.go .bp-scan { animation:scan 1.1s cubic-bezier(.23,1,.32,1) both; }
+
+  /* Nav */
+  #main-nav { transition:background .3s ease, box-shadow .3s ease, padding .3s ease; }
+  #main-nav.scrolled { padding-top:.6rem; padding-bottom:.6rem; }
+  #main-nav .nav-link { color:#fff; font-weight:600; position:relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; width:100%; height:2px; background:#ff5f20; transform:scaleX(0); transform-origin:left; transition:transform .25s cubic-bezier(.23,1,.32,1); pointer-events:none; }
+  @media (hover:hover) { .nav-link:hover::after { transform:scaleX(1); } }
+  .nav-drop { position:relative; }
+  .nav-drop .drop { position:absolute; top:100%; left:-1rem; padding-top:.9rem; opacity:0; pointer-events:none; transform:translateY(6px) scale(.97); transform-origin:top left; transition:opacity .22s cubic-bezier(.23,1,.32,1), transform .22s cubic-bezier(.23,1,.32,1); }
+  .nav-drop:hover .drop, .nav-drop:focus-within .drop { opacity:1; pointer-events:auto; transform:none; }
+  .drop-sheet a { color:#fff; font-weight:600; }
+  @media (hover:hover) { .drop-sheet a:hover { background:rgba(255,95,32,.22); } }
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1); }
+  #mobile-menu.open { max-height:calc(100svh - 64px); overflow-y:auto; }
+  #mobile-menu a { color:#fff; }
+  .burger-line { display:block; width:22px; height:2px; border-radius:2px; background:#fff; transition:transform .3s ease, opacity .3s ease; }
+  #burger.open .l1 { transform:translateY(6px) rotate(45deg); }
+  #burger.open .l2 { opacity:0; }
+  #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
+
+  /* Buttons: ETEC orange carries ink text (white on it fails contrast) */
+  .btn-primary { background:#ff5f20; color:#0b0b0c; box-shadow:0 8px 24px -8px rgba(255,95,32,.6); transition:transform .2s ease, background .2s ease, box-shadow .2s ease; }
+  .btn-ghost { border:2px solid rgba(255,255,255,.55); color:#fff; background:rgba(11,11,12,.6); transition:transform .2s ease, background .2s ease, border-color .2s ease; }
+  .btn-ink { background:#0b0b0c; color:#fff; transition:transform .2s ease, background .2s ease; }
+  .btn-line { border:2px solid #0b0b0c; color:#0b0b0c; background:#fff; transition:transform .2s ease, background .2s ease, color .2s ease; }
+  @media (hover:hover) {
+    .btn-primary:hover { transform:translateY(-2px); background:#ff7d48; }
+    .btn-ghost:hover { transform:translateY(-2px); background:rgba(11,11,12,.85); border-color:#fff; }
+    .btn-ink:hover { transform:translateY(-2px); background:#34343a; }
+    .btn-line:hover { transform:translateY(-2px); background:#0b0b0c; color:#fff; }
+  }
+  .link-arrow, .link-arrow-d { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; font-weight:700; }
+  .link-arrow { color:#b93c0a; } .link-arrow-d { color:#ff5f20; }
+  .link-arrow i, .link-arrow-d i { transition:transform .2s ease; }
+  @media (hover:hover) { .link-arrow:hover i, .link-arrow-d:hover i { transform:translateX(4px); } }
+  .crumb { display:flex; align-items:center; gap:.6rem; font-size:.9rem; font-weight:600; color:#fff; }
+  .crumb a { color:#ff5f20; min-height:44px; display:inline-flex; align-items:center; } .crumb i { font-size:.6rem; }
+  .chip-o { display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .75rem; border-radius:8px; background:#ff5f20; color:#0b0b0c; font-weight:700; font-size:.85rem; }
+
+  /* Stat tiles */
+  .stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; margin-top:1.5rem; }
+  @media (min-width:640px) { .stats { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  .stats li { border-radius:14px; padding:.8rem .9rem; background:#f6f3ec; border:1px solid #ddd4c2; }
+  .stats li span { display:block; font-size:.8rem; font-weight:600; color:#3f3c38; }
+  .stats li b { display:block; margin-top:.15rem; font-family:Jost,sans-serif; font-size:1.12rem; line-height:1.2; color:#0b0b0c; }
+  .stats.dark li { background:rgba(255,255,255,.07); border-color:rgba(255,255,255,.16); }
+  .stats.dark li span { color:#fff; } .stats.dark li b { color:#ff5f20; }
+
+  /* Suitability pips */
+  .pips { display:inline-flex; gap:4px; flex:0 0 auto; }
+  .pips i { width:20px; height:9px; border-radius:3px; background:#d8cfbc; }
+  .pips i.on { background:#b93c0a; }
+  .panel-d .pips i, .frow .pips i { background:rgba(255,255,255,.2); } .panel-d .pips i.on, .frow .pips i.on { background:#ff5f20; }
+  .suit li { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.7rem 0; border-bottom:1px solid rgba(255,255,255,.14); }
+  .suit li:last-child { border-bottom:0; }
+  .suit-name { display:flex; align-items:center; gap:.7rem; font-weight:600; color:#fff; }
+  .suit-name i { width:1.2rem; text-align:center; color:#ff5f20; }
+
+  /* Model blocks */
+  .studio { border-radius:24px; background:#fff; border:1px solid #ddd4c2; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+  .studio img { width:100%; display:block; }
+  #hero .studio { border-color:rgba(255,95,32,.45); }
+  .pw { color:#b93c0a; white-space:nowrap; }
+  .price { margin-top:1.1rem; display:flex; flex-wrap:wrap; align-items:baseline; gap:.2rem .8rem; }
+  .price b { font-family:Jost,sans-serif; font-size:1.7rem; color:#0b0b0c; } .price span { font-size:.88rem; color:#3f3c38; }
+  .stock { margin-top:.9rem; display:flex; gap:.6rem; align-items:flex-start; padding:.7rem .9rem; border-radius:12px; background:#ebe2cf; color:#1b1b1d; font-size:.92rem; font-weight:500; }
+  .stock i { margin-top:.2rem; color:#b93c0a; }
+  .opts { margin-top:1.4rem; display:grid; gap:.7rem; }
+  .optrow { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .8rem; }
+  .optrow > span { font-weight:700; color:#0b0b0c; min-width:4.2rem; }
+  .optrow ul { display:flex; flex-wrap:wrap; gap:.4rem; }
+  .optrow li { padding:.3rem .7rem; border-radius:999px; border:1.5px solid #0b0b0c; font-size:.86rem; font-weight:600; color:#0b0b0c; background:#fff; }
+  .panel-l, .panel-d { border-radius:22px; padding:1.6rem; }
+  .panel-l { background:#fff; border:1px solid #ddd4c2; }
+  .bg-white .panel-l { background:#f6f3ec; }
+  .panel-d { background:#0b0b0c; color:#fff; background-image:linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size:24px 24px; }
+  .panel-l h3, .panel-d h3 { font-weight:700; font-size:1.2rem; margin-bottom:.9rem; } .panel-l h3 { color:#0b0b0c; } .panel-d h3 { color:#fff; }
+  .spec > div { display:flex; justify-content:space-between; gap:1rem; padding:.55rem 0; border-bottom:1px dashed #cfc5b0; font-size:.95rem; }
+  .spec > div:last-child { border-bottom:0; }
+  .spec dt { color:#3f3c38; flex:0 0 auto; max-width:48%; } .spec dd { font-weight:600; color:#0b0b0c; text-align:right; }
+  .spec.dark > div { border-color:rgba(255,255,255,.2); } .spec.dark dt { color:#fff; } .spec.dark dd { color:#ff5f20; }
+  .ticks li, .crosses li { position:relative; padding:.3rem 0 .3rem 1.7rem; font-size:.97rem; color:#1b1b1d; }
+  .ticks li::before { content:''; position:absolute; left:0; top:.72em; width:.85rem; height:.45rem; border-left:2.5px solid #b93c0a; border-bottom:2.5px solid #b93c0a; transform:translateY(-70%) rotate(-45deg); }
+  .crosses li::before, .crosses li::after { content:''; position:absolute; left:.05rem; top:.95em; width:.85rem; height:2.5px; background:#3f3c38; transform:rotate(45deg); }
+  .crosses li::after { transform:rotate(-45deg); }
+  .ticks.dark li { color:#fff; } .ticks.dark li::before { border-color:#ff5f20; }
+  @media (min-width:768px) { .ticks.two { columns:2; column-gap:3rem; } .ticks.two li { break-inside:avoid; } }
+  .notes { display:grid; gap:0; border-top:1px solid #ddd4c2; }
+  .notes > div { display:grid; gap:.2rem 2rem; padding:1rem 0; border-bottom:1px solid #ddd4c2; }
+  @media (min-width:768px) { .notes > div { grid-template-columns:16rem 1fr; } }
+  .notes dt { font-weight:700; color:#0b0b0c; } .notes dd { color:#3f3c38; line-height:1.6; }
+  .fineprint { font-size:.88rem; color:#3f3c38; line-height:1.55; } .fineprint-d { font-size:.88rem; color:#fff; line-height:1.55; }
+  .photo { width:100%; border-radius:24px; display:block; }
+  .details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:2.2rem; }
+  @media (min-width:1024px) { .details { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  .details figure { border-radius:18px; overflow:hidden; background:#0b0b0c; }
+  .details img { width:100%; aspect-ratio:1/1; object-fit:cover; display:block; }
+  .details figcaption { padding:.7rem .9rem; color:#fff; font-weight:600; font-size:.92rem; }
+  .details figure:nth-child(even) { transform:translateY(0); }
+  @media (min-width:1024px) { .details figure:nth-child(even) { margin-top:2rem; } }
+
+  /* Figures that draw themselves when seen */
+  .fig .grow { transform:scaleX(0); transform-origin:left; transition:transform .5s cubic-bezier(.23,1,.32,1); }
+  .fig.go .grow { transform:none; }
+  .rbar { margin-bottom:1rem; }
+  .rbar-top { display:flex; justify-content:space-between; gap:1rem; font-size:.93rem; margin-bottom:.4rem; color:#1b1b1d; }
+  .rbar-top span { color:#3f3c38; } .rbar-top span b { color:#0b0b0c; margin-right:.3rem; }
+  .rbar-track { height:20px; border-radius:999px; background:#ddd4c2; overflow:hidden; }
+  .rbar-fill { width:var(--w); height:100%; border-radius:999px; background:#ff5f20; }
+  .rbar-fill.lead { background:#8a8377; }
+  .rangefig.dark .rbar-top, .rangefig.dark .rbar-top span, .rangefig.dark .rbar-top span b { color:#fff; }
+  .rangefig.dark .rbar-track { background:rgba(255,255,255,.14); } .rangefig.dark .rbar-fill.lead { background:#b9b1a2; }
+  .rbar-solar { margin-top:1.2rem; padding:.75rem 1rem; border-radius:12px; background:#ff5f20; color:#0b0b0c; font-weight:700; font-size:.95rem; display:flex; gap:.6rem; align-items:center; }
+  .wscale { display:flex; justify-content:space-between; font-size:.8rem; font-weight:600; color:#3f3c38; margin-bottom:.6rem; }
+  .wrow { margin-bottom:.9rem; }
+  .wrow-top { display:flex; justify-content:space-between; gap:1rem; font-size:.93rem; margin-bottom:.35rem; color:#1b1b1d; } .wrow-top b { color:#0b0b0c; }
+  .wtrack { position:relative; height:16px; border-radius:6px; background:#ddd4c2; overflow:hidden; }
+  .wbar { position:absolute; left:0; top:0; bottom:0; width:var(--w); background:#b93c0a; border-radius:6px; }
+  .wbar.ext { background:repeating-linear-gradient(135deg, #e7a685 0 6px, #f3cdb8 6px 12px); }
+  .wfig.dark .wscale, .wfig.dark .wrow-top, .wfig.dark .wrow-top b { color:#fff; } .wfig.dark .wtrack { background:rgba(255,255,255,.14); } .wfig.dark .wbar { background:#ff5f20; }
+  .wfig.dark .wbar.ext { background:repeating-linear-gradient(135deg, rgba(255,95,32,.55) 0 6px, rgba(255,95,32,.25) 6px 12px); }
+  .extras { margin-top:1.1rem; display:grid; gap:.4rem; }
+  .extras li { display:flex; justify-content:space-between; gap:1rem; padding:.55rem .9rem; border-radius:10px; background:#ebe2cf; color:#0b0b0c; font-size:.92rem; font-weight:600; }
+  .extras li b { white-space:nowrap; }
+  .rangefig.dark .extras li { background:#ff8a5a; }
+  .rbar-top > b { white-space:nowrap; font-family:Jost,sans-serif; font-size:1.02rem; }
+  .pls { display:grid; gap:1.2rem; } @media (min-width:900px) { .pls { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .pl { border-radius:22px; background:#fff; border:1px solid #ddd4c2; overflow:hidden; display:grid; } @media (min-width:560px) { .pl { grid-template-columns:38% 1fr; } }
+  .pl-img { display:flex; align-items:center; background:#fff; } .pl-img img { width:100%; display:block; }
+  .pl-body { padding:1.3rem 1.4rem 1.2rem; border-top:1px solid #ddd4c2; } @media (min-width:560px) { .pl-body { border-top:0; border-left:1px solid #ddd4c2; } }
+  .pl-body h3 { font-size:1.4rem; font-weight:700; color:#0b0b0c; line-height:1.15; } .pl-body .price { margin-top:.3rem; margin-bottom:1rem; } .pl-body .price b { font-size:1.45rem; }
+  .accl > div { display:grid; gap:.2rem 1.5rem; padding:.9rem 0; border-bottom:1px dashed #cfc5b0; } @media (min-width:560px) { .accl > div { grid-template-columns:1fr 1fr; } }
+  .accl dt { font-weight:700; color:#0b0b0c; } .accl dt small, .spec dt small { display:block; font-weight:600; color:#3f3c38; font-size:.8rem; }
+  .accl dd b { display:block; font-family:Jost,sans-serif; font-size:1.15rem; color:#b93c0a; } .accl dd span { color:#3f3c38; font-size:.92rem; line-height:1.5; }
+  .cmp.batt .cmp-row { grid-template-columns:9.5rem 1fr 5rem; } .cmp.batt .cmp-row span { white-space:normal; }
+  .rentfig .btn-primary { color:#0b0b0c; }
+  .cmp { border-radius:22px; background:#f6f3ec; border:1px solid #ddd4c2; padding:1.5rem; }
+  .cmp h3 { font-size:1.1rem; font-weight:700; color:#0b0b0c; margin-bottom:1rem; }
+  .cmp-row { display:grid; grid-template-columns:7.6rem 1fr 4.4rem; align-items:center; gap:.6rem; padding:.24rem 0; font-size:.86rem; }
+  .cmp-row span { color:#1b1b1d; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .cmp-row small { color:#3f3c38; font-weight:500; }
+  .cmp-row b { text-align:right; color:#0b0b0c; font-family:Jost,sans-serif; }
+  .cmp-track { height:12px; border-radius:999px; background:#ddd4c2; overflow:hidden; } .cmp-fill { width:var(--w); height:100%; background:#b93c0a; border-radius:999px; }
+
+  /* Hero viewer */
+  .viewer { border-radius:26px; background:rgba(11,11,12,.82); border:1px solid rgba(255,255,255,.16); padding:1rem; }
+  @media (min-width:640px) { .viewer { padding:1.4rem; } }
+  .vtabs { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:1rem; }
+  .vtab, .rtab { min-height:44px; padding:.45rem .9rem; border-radius:10px; font-weight:600; font-size:.9rem; color:#fff; background:rgba(255,255,255,.08); border:1.5px solid rgba(255,255,255,.2); transition:background .2s ease, color .2s ease, border-color .2s ease; }
+  .vtab[aria-selected="true"], .rtab[aria-selected="true"] { background:#ff5f20; border-color:#ff5f20; color:#0b0b0c; }
+  .vpanel, .rtab-panel { display:none; } .vpanel.show, .rtab-panel.show { display:block; }
+  .vmeta { margin-top:1rem; } .vmeta p { color:#fff; font-size:1.05rem; } .vmeta p b { font-family:Jost,sans-serif; font-size:1.3rem; margin-right:.4rem; }
+  .vmeta .stats { margin-top:.8rem; margin-bottom:.4rem; }
+
+  /* Finder */
+  .fchips { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .fchip { min-height:48px; padding:.6rem 1.05rem; border-radius:12px; font-family:Jost,sans-serif; font-weight:600; color:#0b0b0c; background:#fff; border:1.5px solid #ddd4c2; display:inline-flex; align-items:center; gap:.55rem; transition:background .2s ease, color .2s ease, border-color .2s ease; }
+  .fchip i { color:#b93c0a; } .fchip[aria-pressed="true"] { background:#0b0b0c; color:#fff; border-color:#0b0b0c; } .fchip[aria-pressed="true"] i { color:#ff5f20; }
+  .fsum { margin-top:1.4rem; font-weight:600; color:#1b1b1d; }
+  .frows { margin-top:1.2rem; display:grid; gap:.7rem; }
+  @media (min-width:900px) { .frows { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .frow { border-radius:18px; background:#0b0b0c; overflow:hidden; transition:opacity .3s ease; }
+  .frow[hidden] { display:none; }
+  .frow a { display:grid; grid-template-columns:96px 1fr; align-items:center; gap:.3rem .9rem; padding:.55rem .9rem .55rem .55rem; color:#fff; min-height:76px; }
+  .frow .fimg { grid-row:span 2; }
+  @media (min-width:480px) { .frow a { grid-template-columns:110px 1fr auto 1.4rem; gap:.9rem; } .frow .fimg { grid-row:auto; } }
+  .fimg { display:block; border-radius:12px; overflow:hidden; background:#fff; aspect-ratio:3/2; } .fimg img { width:100%; height:100%; object-fit:cover; display:block; }
+  .fname b { display:block; font-family:Jost,sans-serif; font-size:1.08rem; line-height:1.15; } .fname small { color:#fff; font-size:.84rem; }
+  .fgo { display:none; color:#ff5f20; } @media (min-width:480px) { .fgo { display:block; } }
+  .frow.top { outline:2px solid #ff5f20; outline-offset:-2px; }
+  @media (hover:hover) { .frow a:hover .fgo i { transform:translateX(3px); } .fgo i { transition:transform .2s ease; } }
+
+  /* Family cards */
+  .fams { display:grid; gap:1rem; grid-template-columns:1fr; }
+  @media (min-width:640px) { .fams { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (min-width:1100px) { .fams { grid-template-columns:repeat(4,minmax(0,1fr)); } .fam.wide { grid-column:span 2; } }
+  .fam { display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:#fff; border:1px solid #ddd4c2; transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease, border-color .3s ease; }
+  .fam-img { display:block; aspect-ratio:3/2; background:#fff; overflow:hidden; } .fam-img img { width:100%; height:100%; object-fit:contain; display:block; transition:transform .4s cubic-bezier(.23,1,.32,1); }
+  .fam-body { display:flex; flex-direction:column; gap:.3rem; padding:1.1rem 1.25rem 1.3rem; border-top:1px solid #ddd4c2; flex:1; background:#f6f3ec; }
+  .fam-body b { font-family:Jost,sans-serif; font-size:1.3rem; color:#0b0b0c; line-height:1.15; } .fam-body small { font-weight:700; color:#b93c0a; font-size:.9rem; }
+  .fam-line { color:#3f3c38; font-size:.95rem; line-height:1.5; margin-top:.2rem; } .fam-price { font-weight:700; color:#0b0b0c; margin-top:.4rem; }
+  .fam-go { margin-top:auto; padding-top:.8rem; font-weight:700; color:#0b0b0c; display:inline-flex; align-items:center; gap:.5rem; }
+  @media (hover:hover) { .fam:hover { transform:translateY(-5px); box-shadow:0 24px 50px -22px rgba(11,11,12,.4); border-color:#ff5f20; } .fam:hover .fam-img img { transform:scale(1.04); } }
+
+  .fam-cta { display:flex; flex-direction:column; gap:.5rem; border-radius:22px; padding:1.5rem; background:#0b0b0c; color:#fff; background-image:linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size:24px 24px; transition:transform .3s cubic-bezier(.23,1,.32,1); }
+  .fam-cta > i { font-size:1.8rem; color:#ff5f20; } .fam-cta b { font-family:Jost,sans-serif; font-size:1.5rem; line-height:1.15; margin-top:.4rem; } .fam-cta span { color:#fff; line-height:1.5; } .fam-cta .fam-go { color:#ff5f20; }
+  @media (hover:hover) { .fam-cta:hover { transform:translateY(-5px); } }
+  /* Why electric: what a petrol engine needs and an ETEC does not */
+  .swap { display:grid; gap:1.2rem; align-items:stretch; }
+  @media (min-width:900px) { .swap { grid-template-columns:1fr auto 1fr; } }
+  .swap-col { border-radius:22px; padding:1.5rem; }
+  .swap-col.out { background:#fff; border:1px dashed #8a8377; } .swap-col.in { background:#0b0b0c; color:#fff; }
+  .swap-col h3 { font-size:1.15rem; font-weight:700; margin-bottom:1rem; } .swap-col.out h3 { color:#0b0b0c; } .swap-col.in h3 { color:#fff; }
+  .swap-chips { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .swap-chips li { display:inline-flex; align-items:center; gap:.5rem; padding:.5rem .8rem; border-radius:10px; font-weight:600; font-size:.95rem; }
+  .swap-col.out li { background:#f6f3ec; color:#3f3c38; border:1px dashed #8a8377; }
+  .swap-col.out li i { color:#8a8377; }
+  .swap-col.in li { background:#ff5f20; color:#0b0b0c; }
+  .swap-arrow { display:flex; align-items:center; justify-content:center; color:#b93c0a; font-size:1.6rem; transform:rotate(90deg); }
+  @media (min-width:900px) { .swap-arrow { transform:none; } }
+  .benefit { border-top:3px solid #ff5f20; padding-top:1.1rem; }
+  .benefit i { font-size:1.5rem; color:#b93c0a; } .benefit b { display:block; margin-top:.7rem; font-family:Jost,sans-serif; font-size:1.3rem; color:#0b0b0c; } .benefit p { margin-top:.4rem; color:#3f3c38; line-height:1.6; }
+
+  /* Support loop and ecosystem hub */
+  .loop { position:relative; width:100%; max-width:440px; aspect-ratio:1/1; margin:0 auto; }
+  .loop svg { position:absolute; inset:0; width:100%; height:100%; }
+  .loop .ring { fill:none; stroke:#cfc5b0; stroke-width:.8; stroke-dasharray:2 2; }
+  .loop .ring-flow { fill:none; stroke:#ff5f20; stroke-width:1.8; stroke-linecap:round; stroke-dasharray:22 229.3; animation:ringflow 7s linear infinite; }
+  .loop .spoke { stroke:#cfc5b0; stroke-width:.6; }
+  .loop-node { position:absolute; width:29%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; background:#0b0b0c; border:2px solid #ff5f20; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.25rem; color:#fff; text-align:center; padding:.3rem; box-shadow:0 14px 30px -14px rgba(11,11,12,.6); }
+  .loop-node i { color:#ff5f20; font-size:1.05rem; }
+  .loop-node span { font-family:Jost,sans-serif; font-weight:600; font-size:clamp(.62rem,2.5vw,.8rem); line-height:1.12; }
+  a.loop-node { transition:transform .25s cubic-bezier(.23,1,.32,1), background .2s ease; }
+  @media (hover:hover) { a.loop-node:hover { transform:translate(-50%,-50%) scale(1.06); background:#232326; } }
+  .loop-core { position:absolute; left:50%; top:50%; width:27%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; background:#fff; border:1px solid #ddd4c2; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 12px rgba(255,95,32,.1), 0 20px 40px -18px rgba(11,11,12,.35); overflow:hidden; }
+  .loop-core img { width:74%; border-radius:0; }
+
+  /* Testimonials */
+  .tgrid { display:grid; gap:1rem; }
+  @media (min-width:768px) { .tgrid { grid-template-columns:repeat(6,minmax(0,1fr)); } .tcard { grid-column:span 2; } .tcard.big { grid-column:span 4; } }
+  .tcard, .quote { border-radius:22px; background:#fff; padding:1.5rem; display:flex; flex-direction:column; justify-content:space-between; gap:1.2rem; }
+  .quote { background:#f6f3ec; border:1px solid #ddd4c2; }
+  .tcard blockquote, .quote blockquote { color:#1b1b1d; line-height:1.65; font-size:1.02rem; }
+  .tcard.big blockquote { font-size:1.14rem; }
+  .tcard figcaption { display:flex; align-items:center; gap:.8rem; font-weight:700; color:#0b0b0c; }
+  .tcard figcaption img { width:52px; height:52px; border-radius:50%; object-fit:cover; flex:0 0 auto; }
+  .quote figcaption { font-weight:700; color:#b93c0a; }
+
+  /* Videos, accessories, misc */
+  .vids { display:grid; gap:1rem; } @media (min-width:640px) { .vids.n2 { grid-template-columns:repeat(2,minmax(0,1fr)); } .vids.n3 { grid-template-columns:repeat(3,minmax(0,1fr)); } .vids.n1 { max-width:560px; } }
+  .vid { position:relative; display:block; border-radius:18px; overflow:hidden; background:#0b0b0c; }
+  .vid img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; opacity:.82; transition:transform .4s cubic-bezier(.23,1,.32,1), opacity .3s ease; }
+  .vid-play { position:absolute; left:50%; top:50%; width:64px; height:64px; margin:-32px 0 0 -32px; border-radius:50%; background:#ff5f20; color:#0b0b0c; display:flex; align-items:center; justify-content:center; font-size:1.2rem; pointer-events:none; }
+  .vid-cap { position:absolute; left:0; right:0; bottom:0; padding:.6rem .9rem; background:rgba(11,11,12,.88); color:#fff; font-weight:600; font-size:.9rem; pointer-events:none; }
+  @media (hover:hover) { .vid:hover img { transform:scale(1.04); opacity:1; } }
+  .accs { display:grid; gap:1rem; grid-template-columns:repeat(2,minmax(0,1fr)); } @media (min-width:900px) { .accs { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  .acc { display:flex; flex-direction:column; border-radius:18px; overflow:hidden; border:1px solid #ddd4c2; background:#fff; transition:transform .3s cubic-bezier(.23,1,.32,1), border-color .3s ease; }
+  .acc img { width:100%; aspect-ratio:1/1; object-fit:contain; display:block; }
+  .acc span { display:block; padding:.8rem 1rem 1rem; border-top:1px solid #ddd4c2; color:#0b0b0c; font-weight:700; background:#f6f3ec; flex:1; } .acc span b { display:block; color:#0b0b0c; font-size:.95rem; line-height:1.3; margin-bottom:.2rem; }
+  @media (hover:hover) { .acc:hover { transform:translateY(-4px); border-color:#ff5f20; } }
+  .adv { border-radius:18px; padding:1.3rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); display:flex; flex-direction:column; gap:.6rem; }
+  .adv i { font-size:1.5rem; color:#ff5f20; } .adv b { font-family:Jost,sans-serif; font-size:1.12rem; color:#fff; line-height:1.25; } .adv span { color:#fff; font-size:.93rem; }
+  .advt { display:flex; gap:1.1rem; border-radius:18px; padding:1.3rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); }
+  .advt i { font-size:1.4rem; color:#ff5f20; margin-top:.2rem; width:1.6rem; text-align:center; flex:0 0 auto; } .advt b { font-family:Jost,sans-serif; font-size:1.12rem; color:#fff; } .advt p { margin-top:.3rem; color:#fff; line-height:1.6; font-size:.96rem; }
+  .buyback { display:grid; gap:1.2rem 2rem; align-items:center; border-radius:22px; padding:1.6rem; background:#ff5f20; color:#0b0b0c; }
+  @media (min-width:768px) { .buyback { grid-template-columns:auto 1fr; } }
+  .buyback b { display:block; font-size:2.6rem; line-height:1; font-weight:700; } .buyback span { font-weight:700; } .buyback p { line-height:1.6; font-weight:500; }
+  .regen { display:flex; align-items:center; justify-content:center; gap:.4rem; }
+  .regen-node { flex:1 1 0; max-width:150px; aspect-ratio:1/1; border-radius:22px; border:1.5px solid rgba(255,255,255,.3); background:rgba(255,255,255,.06); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.5rem; color:#fff; }
+  .regen-node i { font-size:1.6rem; color:#ff5f20; } .regen-node b { font-family:Jost,sans-serif; font-size:.95rem; }
+  .regen-node.key { background:#ff5f20; border-color:#ff5f20; color:#0b0b0c; } .regen-node.key i { color:#0b0b0c; }
+  .regen-arrow { flex:0 0 clamp(22px,7vw,60px); height:4px; border-radius:2px; background-image:linear-gradient(90deg,#ff5f20 50%, transparent 50%); background-size:12px 4px; animation:dashrun .7s linear infinite; }
+  .gl-card { border-radius:22px; padding:1.5rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); } .gl-card h3 { font-size:1.2rem; font-weight:700; color:#fff; margin-bottom:.6rem; }
+  .cutfig { max-width:760px; }
+  .cut-deck { display:flex; gap:2%; padding:5% 4%; border-radius:999px; background:#3aa935; border:3px solid #fff; }
+  .cut-deck span { flex:1; aspect-ratio:1/1; border-radius:50%; border:3px dashed #0b0b0c; background:radial-gradient(circle, #0b0b0c 0 9%, transparent 10%); }
+  .cut-dim { display:flex; align-items:center; gap:.8rem; margin-top:1rem; color:#fff; } .cut-dim i { flex:1; height:2px; background:#ff5f20; } .cut-dim b { font-family:Jost,sans-serif; text-align:center; }
+  .cut-h { margin-top:.6rem; text-align:center; color:#fff; font-weight:600; }
+  .jumps { display:grid; gap:.7rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .jump { min-height:84px; border-radius:18px; padding:1rem 1.1rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.2); color:#fff; font-family:Jost,sans-serif; font-weight:600; font-size:1.05rem; display:flex; align-items:center; gap:.8rem; transition:background .2s ease, border-color .2s ease; }
+  .jump i { color:#ff5f20; font-size:1.3rem; width:1.6rem; text-align:center; } @media (hover:hover) { .jump:hover { background:rgba(255,95,32,.2); border-color:#ff5f20; } }
+  .parts { display:grid; gap:1rem; grid-template-columns:repeat(2,minmax(0,1fr)); } @media (min-width:768px) { .parts { grid-template-columns:repeat(3,minmax(0,1fr)); } } @media (min-width:1100px) { .parts { grid-template-columns:repeat(5,minmax(0,1fr)); } }
+  .part { border-radius:16px; overflow:hidden; background:#fff; border:1px solid #ddd4c2; display:flex; flex-direction:column; }
+  .part img { width:100%; aspect-ratio:1/1; object-fit:contain; display:block; background:#fff; }
+  .part div { padding:.8rem .9rem 1rem; border-top:1px solid #ddd4c2; flex:1; display:flex; flex-direction:column; gap:.2rem; }
+  .part h3 { font-family:Figtree,sans-serif; letter-spacing:0; font-size:.95rem; font-weight:600; line-height:1.3; color:#0b0b0c; } .part-sku { font-size:.8rem; color:#3f3c38; font-weight:600; } .part-price { margin-top:auto; padding-top:.4rem; font-family:Jost,sans-serif; font-weight:700; font-size:1.15rem; color:#0b0b0c; }
+  .triple { display:grid; gap:.8rem; grid-template-columns:1fr; } @media (min-width:640px) { .triple { grid-template-columns:repeat(3,minmax(0,1fr)); } .triple figure:nth-child(2) { margin-top:2rem; } }
+  .triple figure { border-radius:18px; overflow:hidden; background:#151517; border:1px solid rgba(255,95,32,.45); } .triple img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; } .triple figcaption { padding:.65rem .9rem; color:#fff; font-weight:600; font-size:.92rem; }
+  .payfig { border-radius:22px; padding:1.5rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); }
+  .pay-months { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:6px; }
+  .m { display:block; aspect-ratio:1/1; border-radius:5px; background:rgba(255,255,255,.16); }
+  .pay-months .m.on { background:#ff5f20; transform:scale(.9); opacity:0; transition:opacity .3s ease calc(var(--i) * 35ms), transform .3s cubic-bezier(.23,1,.32,1) calc(var(--i) * 35ms); }
+  .fig.go .pay-months .m.on { opacity:1; transform:none; }
+  .pay-legend { display:flex; flex-wrap:wrap; gap:.5rem 1.4rem; margin-top:1.1rem; color:#fff; font-size:.9rem; font-weight:600; } .pay-legend span { display:inline-flex; align-items:center; gap:.5rem; } .pay-legend .m { width:14px; } .pay-legend .m.on { background:#ff5f20; }
+  .benefits li { padding:.9rem 0; border-bottom:1px solid rgba(255,255,255,.18); color:#fff; line-height:1.6; } .benefits li b { display:block; font-family:Jost,sans-serif; font-size:1.15rem; color:#ff5f20; }
+  .kit { display:grid; border-radius:24px; overflow:hidden; background:#fff; border:1px solid #ddd4c2; } @media (min-width:1024px) { .kit { grid-template-columns:2fr 3fr; } }
+  .kit-img { background:#fff; display:flex; align-items:center; justify-content:center; padding:1rem; } .kit-img img { width:100%; max-width:440px; } .kit-body { padding:1.6rem; border-top:1px solid #ddd4c2; } @media (min-width:1024px) { .kit-body { border-top:0; border-left:1px solid #ddd4c2; padding:2.2rem; } }
+  .kit-body h4 { font-size:1rem; font-weight:700; color:#0b0b0c; margin-bottom:.4rem; } .kit-body .spec { margin-top:1rem; }
+  .rentfig { border-radius:26px; border:1px solid rgba(255,95,32,.45); background:#000; padding:2.4rem 1.6rem; text-align:center; color:#fff; }
+  .rentfig p { font-size:1.15rem; font-weight:600; } .rentfig b { display:block; font-size:clamp(3.6rem,13vw,6rem); line-height:1; color:#ff5f20; margin:.4rem 0; } .rentfig span { font-size:1.3rem; font-weight:700; } .rentfig small { display:block; margin-top:1rem; font-size:.95rem; }
+  .rent { border-radius:24px; background:#fff; border:1px solid #ddd4c2; overflow:hidden; } .rent .studio { border:0; border-radius:0; border-bottom:1px solid #ddd4c2; } .rent > div:last-child { padding:1.5rem; } .rent .spec { margin-top:1.2rem; }
+  .dealfig { border-radius:26px; border:1px solid rgba(255,95,32,.45); background:#000; padding:1.6rem; color:#fff; }
+  .dealfig > b { font-size:4.2rem; line-height:1; color:#ff5f20; } .dealfig > span { display:block; font-weight:600; margin-bottom:1.1rem; }
+  .dealfig li { display:grid; grid-template-columns:7.4rem 1fr 1.4rem; align-items:center; gap:.7rem; padding:.28rem 0; font-size:.92rem; font-weight:600; }
+  .dealfig li i { display:block; height:10px; border-radius:999px; background:#ff5f20; width:var(--w); } .dealfig li b { text-align:right; font-family:Jost,sans-serif; }
+  .pillars { display:grid; gap:1.2rem; } @media (min-width:900px) { .pillars { grid-template-columns:repeat(3,minmax(0,1fr)); } .pillar:nth-child(2) { margin-top:2.5rem; } }
+  .pillar { border-radius:22px; overflow:hidden; background:#fff; border:1px solid #ddd4c2; } .pillar img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; } .pillar div { padding:1.3rem 1.4rem 1.5rem; } .pillar h3 { font-size:1.25rem; font-weight:700; color:#0b0b0c; line-height:1.2; } .pillar p { margin-top:.6rem; color:#3f3c38; line-height:1.6; }
+  .dirgrid { columns:1; column-gap:1.2rem; } @media (min-width:640px) { .dirgrid { columns:2; } } @media (min-width:1100px) { .dirgrid { columns:3; } }
+  .prov { break-inside:avoid; margin-bottom:1.2rem; border-radius:18px; padding:1.2rem 1.3rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); }
+  .prov h3 { display:flex; justify-content:space-between; align-items:center; font-size:1.15rem; font-weight:700; color:#fff; margin-bottom:.5rem; } .prov h3 span { min-width:2rem; text-align:center; padding:.1rem .5rem; border-radius:8px; background:#ff5f20; color:#0b0b0c; font-size:.95rem; }
+  .prov li { padding:.3rem 0; color:#fff; font-size:.95rem; border-top:1px solid rgba(255,255,255,.12); }
+
+  .faq-item .faq-answer { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1); }
+  .faq-item.open .faq-answer { max-height:520px; }
+  .faq-item .chev { transition:transform .3s ease; } .faq-item.open .chev { transform:rotate(180deg); }
+  .faq-item.open { border-color:#ff5f20; }
+
+  .contact-list a, .contact-list div { display:flex; align-items:center; gap:1rem; min-height:56px; padding:.5rem .9rem; border-radius:14px; background:#fff; border:1px solid #ddd4c2; color:#3f3c38; font-size:.9rem; }
+  .contact-list i { width:2.4rem; height:2.4rem; border-radius:10px; background:#0b0b0c; color:#ff5f20; display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
+  .contact-list b { display:block; color:#0b0b0c; font-size:1.02rem; overflow-wrap:anywhere; }
+  @media (hover:hover) { .contact-list a:hover { border-color:#ff5f20; } }
+  .field { width:100%; border:1.5px solid #cfc5b0; border-radius:10px; padding:.8rem 1rem; font:inherit; font-size:1rem; background:#fff; color:#0b0b0c; transition:border-color .2s ease, box-shadow .2s ease; }
+  .field:focus { outline:none; border-color:#b93c0a; box-shadow:0 0 0 4px rgba(255,95,32,.2); }
+  .label { display:block; font-size:.88rem; font-weight:600; color:#0b0b0c; margin-bottom:.4rem; }
+  .form-status { display:none; } .form-status.show { display:block; }
+  .scroll-mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,.6); border-radius:14px; position:relative; }
+  .scroll-mouse::after { content:''; position:absolute; left:50%; top:7px; width:4px; height:8px; margin-left:-2px; border-radius:2px; background:#ff5f20; animation:scrollDot 1.8s ease-out infinite; }
+  .foot-h { font-family:Jost,sans-serif; font-weight:700; color:#fff; font-size:1.05rem; margin-bottom:.8rem; }
+  footer a.fl { display:inline-flex; align-items:center; min-height:40px; color:#fff; } @media (hover:hover) { footer a.fl:hover { color:#ff5f20; } }
+  section[id] { scroll-margin-top:84px; }
+
+  /* Craft floor (BUILD_RULES s10) */
+  ::selection { background:#ff5f20; color:#0b0b0c; }
+  html { -webkit-tap-highlight-color:transparent; }
+  :focus-visible { outline:2px solid #b93c0a; outline-offset:3px; border-radius:6px; }
+  .bg-ink :focus-visible, #hero :focus-visible, footer :focus-visible, nav :focus-visible, .panel-d :focus-visible, .frow :focus-visible { outline-color:#ff5f20; }
+  .btn-primary:active, .btn-ghost:active, .btn-ink:active, .btn-line:active, button:active, .fam:active, .acc:active, .jump:active { transform:scale(.97); transition-duration:.1s; }
+  .min-h-screen { min-height:100svh; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; animation-delay:0s !important; transition-duration:.01ms !important; transition-delay:0s !important; scroll-behavior:auto !important; }
+    .fade-up, .reveal { opacity:1 !important; transform:none !important; }
+    .bp-frame img { clip-path:none !important; } .bp-scan { display:none; }
+    .fig .grow { transform:none !important; } .pay-months .m.on { opacity:1 !important; transform:none !important; }
+    .loop .ring-flow, .regen-arrow, .scroll-mouse::after { animation:none !important; }
+    .hero-bg { background-attachment:scroll; }
+  }
+
+  /* House glass layer (BUILD_RULES s10): floating chrome only - nav after scroll, menu sheet, dropdown */
+  #main-nav.scrolled { background:rgba(11,11,12,.68); -webkit-backdrop-filter:blur(20px) saturate(170%); backdrop-filter:blur(20px) saturate(170%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 12px 32px -14px rgba(0,0,0,.6); }
+  #main-nav.scrolled::after { content:''; position:absolute; left:0; right:0; top:100%; height:14px; pointer-events:none; background:linear-gradient(to bottom, rgba(11,11,12,.3), rgba(11,11,12,0)); }
+  .drop-sheet { background:rgba(11,11,12,.72); -webkit-backdrop-filter:blur(20px) saturate(170%); backdrop-filter:blur(20px) saturate(170%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 24px 50px -18px rgba(0,0,0,.7); border:1px solid rgba(255,255,255,.14); }
+  #mobile-menu { background:rgba(11,11,12,.72); -webkit-backdrop-filter:blur(22px) saturate(170%); backdrop-filter:blur(22px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.12); }
+  #mobile-menu > * { opacity:0; transform:scale(.97) translateY(-4px); transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .24s cubic-bezier(.23,1,.32,1); }
+  #mobile-menu.open > * { opacity:1; transform:none; }
+  @media (prefers-reduced-transparency: reduce) {
+    #main-nav.scrolled, #mobile-menu, .drop-sheet { background:#0b0b0c !important; -webkit-backdrop-filter:none; backdrop-filter:none; }    #chatbot-window { background:#fff !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+  }
+  @media (prefers-contrast: more) {
+    #main-nav.scrolled, #mobile-menu, .drop-sheet { background:#0b0b0c !important; -webkit-backdrop-filter:none; backdrop-filter:none; border-bottom:1px solid #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) { #mobile-menu > * { transition:opacity .15s linear; transform:none; } }
+#chatbot-window{background:rgba(255,255,255,.9) !important;backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 60px -18px rgba(11,11,12,.5) !important;}</style>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  </head>
+<body>
+<!-- NAV -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 py-4">
+  <div class="max-w-7xl mx-auto px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3 sm:gap-6">
+    <a href="index.html#hero" class="flex items-center shrink-0" aria-label="ETEC home">
+      <img src="./assets/logo-white.png" alt="ETEC: setting standards others chase" class="h-10 sm:h-12 w-auto" width="507" height="152">
+    </a>
+    <div class="hidden xl:flex items-center gap-7 text-[.95rem] whitespace-nowrap">
+      <div class="nav-drop">
+        <a href="index.html#vehicles" class="nav-link">Vehicles <i class="fas fa-chevron-down text-[.6rem] ml-1" aria-hidden="true"></i></a>
+        <div class="drop"><div class="drop-sheet w-72 rounded-2xl p-2"><a href="bike-bakkie.html" class="block rounded-lg px-4 py-2.5">Bike Bakkie</a><a href="quad-bakkie.html" class="block rounded-lg px-4 py-2.5">Quad Bakkie</a><a href="apex.html" class="block rounded-lg px-4 py-2.5">Apex</a><a href="blitz.html" class="block rounded-lg px-4 py-2.5">Blitz Cruiser &amp; Blitz MAX</a><a href="glide.html" class="block rounded-lg px-4 py-2.5">Glide range</a><a href="rugon.html" class="block rounded-lg px-4 py-2.5">Rugon 4x4</a><a href="sparki.html" class="block rounded-lg px-4 py-2.5">Sparki</a><a href="vmoto.html" class="block rounded-lg px-4 py-2.5">Vmoto Scooter</a><a href="duromower.html" class="block rounded-lg px-4 py-2.5">DuroMower</a></div></div>
+      </div>
+      <a href="index.html#finder" class="nav-link">Find your fit</a>
+      <a href="price-list.html" class="nav-link">Prices</a>
+      <a href="parts.html" class="nav-link">Parts</a>
+      <a href="conversion-kits.html" class="nav-link">Conversion kits</a>
+      <a href="rentals.html" class="nav-link">Rentals</a>
+      <a href="dealers.html" class="nav-link">Dealers</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden sm:inline-flex btn-primary rounded-lg px-5 py-2.5 text-sm font-bold items-center gap-2 whitespace-nowrap"><i class="fas fa-file-signature text-xs" aria-hidden="true"></i> Request a quote</a>
+      <button id="burger" class="xl:hidden shrink-0 w-11 h-11 flex flex-col items-center justify-center gap-[4px]" aria-label="Open menu" aria-expanded="false">
+        <span class="burger-line l1"></span><span class="burger-line l2"></span><span class="burger-line l3"></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="xl:hidden">
+    <div class="px-5 py-4 flex flex-col gap-1 font-semibold border-t border-white/15">
+      <a href="index.html#vehicles" class="mobile-link py-2.5">Vehicles</a>
+      <a href="bike-bakkie.html" class="mobile-link py-2.5 pl-4 font-medium">Bike Bakkie</a><a href="quad-bakkie.html" class="mobile-link py-2.5 pl-4 font-medium">Quad Bakkie</a><a href="apex.html" class="mobile-link py-2.5 pl-4 font-medium">Apex</a><a href="blitz.html" class="mobile-link py-2.5 pl-4 font-medium">Blitz Cruiser &amp; Blitz MAX</a><a href="glide.html" class="mobile-link py-2.5 pl-4 font-medium">Glide range</a><a href="rugon.html" class="mobile-link py-2.5 pl-4 font-medium">Rugon 4x4</a><a href="sparki.html" class="mobile-link py-2.5 pl-4 font-medium">Sparki</a><a href="vmoto.html" class="mobile-link py-2.5 pl-4 font-medium">Vmoto Scooter</a><a href="duromower.html" class="mobile-link py-2.5 pl-4 font-medium">DuroMower</a>
+      <a href="index.html#finder" class="mobile-link py-2.5">Find your fit</a>
+      <a href="index.html#lithium" class="mobile-link py-2.5">Lithium</a>
+      <a href="price-list.html" class="mobile-link py-2.5">Price list</a>
+      <a href="parts.html" class="mobile-link py-2.5">Parts</a>
+      <a href="conversion-kits.html" class="mobile-link py-2.5">Conversion kits</a>
+      <a href="rentals.html" class="mobile-link py-2.5">Rentals</a>
+      <a href="dealers.html" class="mobile-link py-2.5">Dealers</a>
+      <a href="#contact" class="mobile-link py-2.5">Contact</a>
+      <a href="#contact" class="mobile-link btn-primary rounded-lg px-5 py-3 mt-2 text-center font-bold" style="color:#0b0b0c">Request a quote</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="hero" class="relative overflow-hidden bg-ink text-white">
+  <div class="bp absolute inset-0 pointer-events-none"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-32 pb-16 lg:pt-40 lg:pb-24 grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-5">
+      <p class="crumb fade-up"><a href="index.html">Home</a><i class="fas fa-chevron-right" aria-hidden="true"></i><span>Conversion kits</span></p>
+      <h1 class="fade-up d1 mt-5 font-display font-bold text-[2.5rem] sm:text-6xl leading-[1.02]">Electric <span class="hl-d">conversion kits</span></h1>
+      <p class="fade-up d2 mt-6 text-lg text-white/85 leading-relaxed max-w-xl">Convert your petrol motorcycle or quad to electric. Less to maintain, nothing to fill up, and with a solar system the charging can be free.</p>
+      
+      <div class="fade-up d3 mt-8 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-primary rounded-xl px-7 py-4 font-bold inline-flex items-center gap-2"><i class="fas fa-file-signature" aria-hidden="true"></i> Request a quote</a>
+        <a href="tel:+27824914894" class="btn-ghost rounded-xl px-7 py-4 font-semibold inline-flex items-center gap-2"><i class="fas fa-phone" aria-hidden="true"></i> 082 491 4894</a>
+      </div>
+    </div>
+    <div class="lg:col-span-7 fade-up d2"><div class="triple"><figure><img src="./assets/c-tw200.webp" alt="Yamaha TW 200 converted to electric" width="600" height="337"><figcaption>TW 200 conversion</figcaption></figure><figure><img src="./assets/c-ktm.webp" alt="KTM motorcycle converted to electric" width="600" height="337"><figcaption>KTM conversion</figcaption></figure><figure><img src="./assets/c-blaster.webp" alt="Yamaha Blaster quad converted to electric" width="600" height="337"><figcaption>Yamaha Blaster conversion</figcaption></figure></div></div>
+  </div>
+</section>
+<section class="relative overflow-hidden py-16 lg:py-24 bg-ink text-white">
+  <div class="bp absolute inset-0 pointer-events-none"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <h2 class="reveal font-display font-bold text-3xl sm:text-4xl text-white max-w-3xl">The sums on a petrol TW</h2>
+    <div class="grid lg:grid-cols-2 gap-10 items-center mt-10"><div class="fig payfig reveal" role="img" aria-label="Chart: a petrol TW motorcycle uses about R 3 000 of petrol a month, so the conversion is paid off in under 20 months"><div class="pay-months"><i class="m on" style="--i:0"></i><i class="m on" style="--i:1"></i><i class="m on" style="--i:2"></i><i class="m on" style="--i:3"></i><i class="m on" style="--i:4"></i><i class="m on" style="--i:5"></i><i class="m on" style="--i:6"></i><i class="m on" style="--i:7"></i><i class="m on" style="--i:8"></i><i class="m on" style="--i:9"></i><i class="m on" style="--i:10"></i><i class="m on" style="--i:11"></i><i class="m on" style="--i:12"></i><i class="m on" style="--i:13"></i><i class="m on" style="--i:14"></i><i class="m on" style="--i:15"></i><i class="m on" style="--i:16"></i><i class="m on" style="--i:17"></i><i class="m on" style="--i:18"></i><i class="m on" style="--i:19"></i><i class="m" style="--i:20"></i><i class="m" style="--i:21"></i><i class="m" style="--i:22"></i><i class="m" style="--i:23"></i></div><div class="pay-legend"><span><i class="m on"></i> A month of petrol saved, about R 3 000</span><span><i class="m"></i> After pay-off</span></div></div><div class="reveal r2"><ul class="benefits"><li><b>Running cost</b>A normal combustion engine of a TW motorcycle consumes on average R 3 000.00 of petrol per month.</li><li><b>Save</b>With rising petrol prices, this electric conversion can be paid off in less than 20 months.</li><li><b>Less maintenance</b>There are fewer moving parts on an electric conversion, which means less maintenance.</li><li><b>Less spend</b>Recharging can be free when charging with a solar system.</li></ul></div></div>
+  </div>
+</section><section id="kits" class="py-16 lg:py-24 bg-paper"><div class="max-w-7xl mx-auto px-5 lg:px-8 space-y-8"><h2 class="reveal font-display font-bold text-3xl sm:text-4xl text-ink">Two kits, everything in the box</h2><div class="kit reveal"><div class="kit-img"><img src="./assets/kit-motorcycle.webp" alt="Motorcycle conversion kit: motor, controller, display, throttle and wiring" loading="lazy"></div><div class="kit-body"><h3 class="font-display font-bold text-2xl text-ink">Motorcycle conversion kit</h3><p class="price"><b>From R 89 160</b> <span>including VAT</span></p><dl class="spec"><div><dt>Motor type</dt><dd>Brushless, PMSM</dd></div><div><dt>Voltage</dt><dd>72V – 110V</dd></div><div><dt>Rated power</dt><dd>3 kW</dd></div><div><dt>Clutch method</dt><dd>Manual</dd></div><div><dt>Primary speed ratio</dt><dd>2:1</dd></div><div><dt>Gear speed ratios</dt><dd>3.27:1, 1.94:1, 1.35:1, 1.04:1</dd></div><div><dt>Max motor speed</dt><dd>6000 RPM</dd></div><div><dt>Poles</dt><dd>8</dd></div><div><dt>Weight</dt><dd>17 kg</dd></div></dl><div class="grid sm:grid-cols-2 gap-6 mt-6"><div><h4>What is included</h4><ul class="ticks"><li>3000 W motor</li><li>150A 72V controller</li><li>4 speed gearbox</li><li>Battery: Lithium 72V 50AH</li><li>Charger: 72V 15AH (waterproof)</li><li>Display screen</li><li>Throttle</li><li>Ignition (waterproof)</li><li>Battery connection plugs</li><li>Charging plug</li><li>Battery plug and lead</li><li>Chain (X-ring)</li></ul></div><div><h4>What is excluded</h4><ul class="crosses"><li>Motorcycle</li></ul></div></div><a href="#contact" class="pick-product btn-ink rounded-xl px-6 py-3.5 font-bold inline-flex items-center gap-2 mt-7" data-product="Motorcycle conversion kit"><i class="fas fa-file-signature" aria-hidden="true"></i> Request a quotation</a></div></div><div class="kit reveal"><div class="kit-img"><img src="./assets/kit-differential.webp" alt="Differential conversion kit: rear differential with motor, controller, charger and harness" loading="lazy"></div><div class="kit-body"><h3 class="font-display font-bold text-2xl text-ink">Differential conversion kit</h3><p class="price"><b>From R 75 000</b> <span>including VAT</span></p><dl class="spec"><div><dt>Motor type</dt><dd>1500 W 60V BLDC</dd></div><div><dt>Controller</dt><dd>1500 W 60V</dd></div><div><dt>Differential</dt><dd>100 PCD rear differential</dd></div><div><dt>Primary speed ratio</dt><dd>1:10</dd></div><div><dt>Charger</dt><dd>60V 5A lead acid</dd></div></dl><div class="grid sm:grid-cols-2 gap-6 mt-6"><div><h4>What is included</h4><ul class="ticks"><li>Motor</li><li>Controller</li><li>Differential</li><li>Charger</li><li>Display screen</li><li>Wiring harness</li><li>Throttle</li><li>Light switch</li><li>Battery connection cables</li></ul></div><div><h4>What is excluded</h4><ul class="crosses"><li>Batteries</li><li>Tyres</li><li>Rims</li></ul></div></div><a href="#contact" class="pick-product btn-ink rounded-xl px-6 py-3.5 font-bold inline-flex items-center gap-2 mt-7" data-product="Differential conversion kit"><i class="fas fa-file-signature" aria-hidden="true"></i> Request a quotation</a></div></div></div></section><section class="py-16 bg-white"><div class="max-w-7xl mx-auto px-5 lg:px-8"><h2 class="reveal font-display font-bold text-3xl text-ink mb-3">Motorcycle conversion kit video</h2><p class="text-smoke mb-8">The gears are switched as on a standard motorcycle.</p><div class="vids n1"><a class="vid" href="https://www.youtube.com/watch?v=RqtpPTwJ09c" target="_blank" rel="noopener" aria-label="Watch conversion kit video 1 on YouTube"><img src="./assets/yt-RqtpPTwJ09c.jpg" alt="" loading="lazy" width="480" height="270"><span class="vid-play"><i class="fas fa-play" aria-hidden="true"></i></span><span class="vid-cap">Watch on YouTube</span></a></div></div></section>
+<section id="contact" class="bg-paper py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-5 gap-10 lg:gap-14">
+    <div class="lg:col-span-2 reveal">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink">Request a quotation</h2>
+      <p class="mt-4 text-lg text-smoke leading-relaxed">Tell us what you need to move, carry or patrol, and where. We will come back to you with a quotation.</p>
+      <ul class="mt-8 space-y-3 contact-list">
+        <li><a href="tel:+27824914894"><i class="fas fa-phone" aria-hidden="true"></i><span><b>082 491 4894</b>Bernard, sales</span></a></li>
+        <li><a href="tel:+27605620314"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i><span><b>060 562 0314</b>Tiaan, technical support</span></a></li>
+        <li><a href="mailto:info@etec.co.za"><i class="fas fa-envelope" aria-hidden="true"></i><span><b>info@etec.co.za</b>Sales, rentals, servicing and parts</span></a></li>
+        <li><div><i class="fas fa-location-dot" aria-hidden="true"></i><span><b>24 Klipspruit, Lydenburg</b>Mpumalanga, 1120, South Africa</span></div></li>
+      </ul>
+    </div>
+    <form id="contact-form" class="reveal r2 lg:col-span-3 rounded-[24px] bg-white border border-line p-6 sm:p-9 space-y-5" data-subject="Conversion kit quotation" action="javascript:void(0)"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div><label class="label" for="c-name">Full name *</label><input id="c-name" name="Full name" class="field" required autocomplete="name"></div>
+        <div><label class="label" for="c-phone">Phone *</label><input id="c-phone" name="Phone" type="tel" class="field" required autocomplete="tel"></div>
+        <div><label class="label" for="c-email">Email *</label><input id="c-email" name="Email" type="email" class="field" required autocomplete="email"></div>
+        <div><label class="label" for="c-town">Town or farm location</label><input id="c-town" name="Location" class="field" autocomplete="address-level2"></div>
+        <div class="sm:col-span-2"><label class="label" for="c-product">I am interested in</label><select id="c-product" name="Interested in" class="field"><option selected>Motorcycle conversion kit</option><option>Differential conversion kit</option><option>Not sure yet</option></select></div>
+      </div>
+      <div><label class="label" for="c-msg">Your message</label><textarea id="c-msg" name="Message" rows="4" class="field"></textarea></div>
+      <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 6 + 1? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary rounded-xl px-7 py-4 font-bold inline-flex items-center gap-2"><i class="fas fa-paper-plane" aria-hidden="true"></i> Send request</button>
+      <p class="form-status text-ink font-semibold" role="status"></p>
+      <p class="fineprint">Sending opens your email app with the request addressed to info@etec.co.za.</p>
+    </form>
+  </div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="bg-ink text-white pt-16 pb-28 sm:pb-10">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <img src="./assets/logo-white.png" alt="ETEC" class="h-14 w-auto" width="507" height="152" loading="lazy">
+        <p class="mt-5 text-white/85 leading-relaxed">100% electric vehicles for South African industries. Assembled and supported from Lydenburg, Mpumalanga.</p>
+        <a class="fl mt-3 font-semibold gap-2" href="https://www.facebook.com/etecelectricvehicles" target="_blank" rel="noopener"><i class="fab fa-facebook text-xl" aria-hidden="true"></i> Facebook</a>
+      </div>
+      <div>
+        <p class="foot-h">Vehicles</p>
+        <ul>
+          <li><a class="fl" href="bike-bakkie.html">Bike Bakkie</a></li><li><a class="fl" href="quad-bakkie.html">Quad Bakkie</a></li><li><a class="fl" href="apex.html">Apex</a></li>
+          <li><a class="fl" href="blitz.html">Blitz Cruiser &amp; Blitz MAX</a></li><li><a class="fl" href="glide.html">Glide range</a></li><li><a class="fl" href="rugon.html">Rugon 4x4</a></li>
+          <li><a class="fl" href="sparki.html">Sparki</a></li><li><a class="fl" href="vmoto.html">Vmoto Scooter</a></li><li><a class="fl" href="duromower.html">DuroMower</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">More from ETEC</p>
+        <ul>
+          <li><a class="fl" href="price-list.html">Price list, August 2026</a></li><li><a class="fl" href="parts.html">Batteries, chargers and parts</a></li><li><a class="fl" href="conversion-kits.html">Conversion kits</a></li>
+          <li><a class="fl" href="rentals.html">Electric vehicle rentals</a></li><li><a class="fl" href="dealers.html">Dealers and partnerships</a></li>
+        </ul>
+        <p class="foot-h mt-6">Policies</p>
+        <ul>
+          <li><a class="fl" href="https://etec.co.za/wp-content/uploads/2023/04/Terms-Conditions-and-Policy.pdf" target="_blank" rel="noopener">Terms &amp; Conditions (PDF)</a></li>
+          <li><a class="fl" href="https://etec.co.za/wp-content/uploads/2023/04/REFUNDS-RETURNS.pdf" target="_blank" rel="noopener">Returns &amp; Refunds (PDF)</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Contact</p>
+        <ul>
+          <li><a class="fl" href="tel:+27824914894">Bernard: 082 491 4894</a></li>
+          <li><a class="fl" href="tel:+27605620314">Tiaan: 060 562 0314</a></li>
+          <li><a class="fl" href="mailto:info@etec.co.za">info@etec.co.za</a></li>
+        </ul>
+        <p class="mt-2 text-white/85 leading-relaxed">24 Klipspruit, Lydenburg<br>Mpumalanga, 1120, South Africa</p>
+      </div>
+    </div>
+    <div class="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-sm text-white/85">
+      <p>&copy; 2026 Etec Technologies (Pty) Ltd. All rights reserved.</p>
+      <p>Website by <a class="fl font-semibold underline" href="https://vantagepc.co.za" target="_blank" rel="noopener">Vantage Point Consulting</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('main-nav');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY>40 || document.getElementById('mobile-menu').classList.contains('open')); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var el=document.querySelector(id); if(!el) return;
+      e.preventDefault();
+      window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:'smooth'});
+    });
+  });
+
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobile-menu');
+  function setMenu(open){ menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open?'Close menu':'Open menu'); onScroll(); }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('.mobile-link').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  function seen(sel, cls, opts){
+    var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add(cls); io.unobserve(e.target); } }); }, opts);
+    document.querySelectorAll(sel).forEach(function(el){ io.observe(el); });
+  }
+  seen('.reveal', 'in', {threshold:.08, rootMargin:'0px 0px -40px 0px'});
+  seen('.fig', 'go', {threshold:.25});
+  seen('.bp-frame.draw', 'go', {threshold:.3});
+
+  // Blueprint drawings: the scan line travels the frame's own width.
+  function sizeScan(f){ f.style.setProperty('--scan', f.clientWidth+'px'); }
+  document.querySelectorAll('.bp-frame').forEach(sizeScan);
+  function redraw(f){ sizeScan(f); f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); }
+
+  // Tabs (hero viewer, range charts)
+  function tabs(container, tabSel, onShow){
+    if(!container) return;
+    var ts=container.querySelectorAll(tabSel);
+    ts.forEach(function(t){ t.addEventListener('click', function(){
+      ts.forEach(function(o){ var on=o===t, p=document.getElementById(o.getAttribute('aria-controls')); o.setAttribute('aria-selected', on); p.classList.toggle('show', on); if(on && onShow) onShow(p); });
+    }); });
+  }
+  tabs(document.getElementById('viewer'), '.vtab', function(p){ var f=p.querySelector('.bp-frame'); if(f) redraw(f); });
+  tabs(document.getElementById('range-tabs'), '.rtab', function(p){ var f=p.querySelector('.fig'); if(f){ f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); } });
+
+  // Finder: re-sort the range by ETEC's own rating for the chosen industry.
+  var app=document.getElementById('finder-app');
+  if(app){
+    var list=document.getElementById('finder-rows'), sum=document.getElementById('finder-sum');
+    var rows=Array.prototype.slice.call(list.children);
+    rows.forEach(function(r,i){ r._i=i; r._r=r.dataset.r.split(',').map(function(v){ return v===''?null:+v; }); });
+    function pick(ind, label){
+      var shown=0, best=0;
+      rows.forEach(function(r){ var v=r._r[ind]; r.hidden=(v===null); if(v!==null){ shown++; if(v>=4) best++; }
+        var h=''; for(var k=0;k<5;k++) h+='<i'+(v!==null&&k<v?' class="on"':'')+'></i>';
+        r.querySelector('.fpips').innerHTML='<span class="pips" role="img" aria-label="'+(v||0)+' out of 5">'+h+'</span>';
+        r.classList.toggle('top', v===5); });
+      rows.slice().sort(function(a,b){ return ((b._r[ind]||0)-(a._r[ind]||0)) || (a._i-b._i); }).forEach(function(r){ list.appendChild(r); });
+      app.querySelectorAll('.fchip').forEach(function(c){ c.setAttribute('aria-pressed', +c.dataset.ind===ind); });
+      sum.textContent='For '+label.toLowerCase()+', ETEC rates '+best+' of '+shown+' models 4 or 5 out of 5. Top-rated models are outlined.';
+    }
+    app.querySelectorAll('.fchip').forEach(function(c){ c.addEventListener('click', function(){ pick(+c.dataset.ind, c.textContent.trim()); }); });
+    pick(0, 'Farming');
+  }
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item=q.parentElement, open=!item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      item.classList.toggle('open', open); q.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Buttons that pre-select the form's product.
+  document.querySelectorAll('.pick-product').forEach(function(a){ a.addEventListener('click', function(){
+    var s=document.getElementById('c-product'); if(!s) return;
+    Array.prototype.forEach.call(s.options, function(o,i){ if(o.text===a.dataset.product) s.selectedIndex=i; });
+  }); });
+
+  // The form opens the visitor's mail client addressed to ETEC's published address. The anti-spam
+  // listener (injected later) runs after this one and cancels the submit when it fails, so wait a tick.
+  var form=document.getElementById('contact-form');
+  if(form){
+    var status=form.querySelector('.form-status');
+    form.addEventListener('submit', function(ev){
+      setTimeout(function(){
+        if(ev.defaultPrevented) return;
+        var lines=[];
+        Array.prototype.forEach.call(form.elements, function(el){
+          if(!el.name || el.name==='website_url_hp' || el.name==='antispam_answer' || el.type==='submit') return;
+          if(el.value.trim()) lines.push(el.name+': '+el.value.trim());
+        });
+        var who=(form.elements['Full name']||{}).value||'';
+        var subject=form.dataset.subject+(who?' from '+who:'');
+        window.location.href='mailto:info@etec.co.za?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+        status.textContent='Thank you. Your email app has opened with your request addressed to info@etec.co.za. Just press send.';
+        status.classList.add('show');
+      }, 0);
+    });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=7;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- Chatbot Widget -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #ff5f20; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
+  #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#ff5f20; color:#111111; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100dvh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #chatbot-window.open { display:flex; }
+  #chat-header { background:#ff5f20; color:#fff; padding:16px 16px 12px; }
+  #chat-header h3 { margin:0; font-size:15px; font-weight:700; color:#fff; font-family:inherit; }
+  #chat-header p { margin:3px 0 0; font-size:11px; color:rgba(255,255,255,0.85); }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#ff5f20; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:background-color .2s ease-out, border-color .2s ease-out, color .2s ease-out; white-space:nowrap; }
+  .chat-chip:hover { background:#ff5f20; color:#fff; border-color:#ff5f20; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#ff5f20; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+
+  /* --- floating widget stack (standard across all builds) --- */
+  #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:148px !important; right:24px !important; z-index:999 !important; }
+  @media (max-width:640px) {
+    #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:144px !important; right:18px !important; }
+  }
+  /* stand down while the chat panel or a full-screen drawer is open */
+  body.chat-open #scrollTop, body.chat-open #scroll-top, body.chat-open .scroll-top, body.chat-open #backToTop, body.chat-open #back-to-top, body.chat-open .back-to-top
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+  body.overlay-open #scrollTop, body.overlay-open #scroll-top, body.overlay-open .scroll-top, body.overlay-open #backToTop, body.overlay-open #back-to-top, body.overlay-open .back-to-top,
+  body.overlay-open #chatbot-btn, body.overlay-open #chatbot-label, body.overlay-open #chatbot-window
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+</style>
+
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with ETEC"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="ETEC" style="width:100%;height:100%;border-radius:50%;object-fit:cover"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#ff5f20;">✕</span></button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <h3><span class="status"></span>ETEC</h3>
+    <p>Usually replies instantly</p>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 Welcome to ETEC — ask me about our electric vehicles and prices, where we are based, or how to get a quote — or type your own question below.</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Vehicles</button>
+    <button class="chat-chip" onclick="askChip('Who are you?')">About</button>
+    <button class="chat-chip" onclick="askChip('Where are you based?')">Location</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're ETEC! Since 2019, ETEC has been bringing reliable, cost-effective and sustainable electric mobility to South Africans. Its electric utility vehicles are assembled in Mpumalanga, and ETEC carries spare parts for every vehicle it manufactures."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to ETEC. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: Bike Bakkie, Quad Bakkie, Apex, Blitz Cruiser and Blitz MAX, Glide range, Rugon 4x4, Vmoto Scooter and Sparki, Lithium batteries, parts and conversion kits. Would you like details on any specific service?"}, {"keywords": ["bike", "bakkie"], "answer": "Bike Bakkie: Three-wheel electric tipper, 1500 W or 3000 W, from R 49 900 incl VAT."}, {"keywords": ["quad", "bakkie"], "answer": "Quad Bakkie: 3000 W four-wheel work vehicle with a 400 kg tipping bin, from R 93 900 incl VAT."}, {"keywords": ["apex"], "answer": "Apex: 3000 W AC-motor utility vehicle with regenerative braking and a 450 kg payload, from R 99 900 incl VAT."}, {"keywords": ["blitz", "cruiser", "blitz"], "answer": "Blitz Cruiser and Blitz MAX: Sit-in electric utility vehicles with a tipping loading bin. Blitz Cruiser from R 86 900 incl VAT."}, {"keywords": ["glide", "range"], "answer": "Glide range: Glide 2, Glide 4 and Glide Utility electric carts for resorts, golf, estates and security, from R 69 900 incl VAT."}, {"keywords": ["rugon"], "answer": "Rugon 4x4: 10 kW electric 4x4 utility vehicles with LiFePO4 batteries. Rugon 2 R 269 900, Rugon 4 R 299 900 incl VAT."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:0824914894\" style=\"color:#ff5f20;text-decoration:underline\">082 491 4894</a><br>\ud83d\udcde <a href=\"tel:0605620314\" style=\"color:#ff5f20;text-decoration:underline\">060 562 0314</a><br>\u2709\ufe0f <a href=\"mailto:info@etec.co.za\" style=\"color:#ff5f20;text-decoration:underline\">info@etec.co.za</a><br>\ud83d\udccd 24 Klipspruit, Lydenburg, Mpumalanga, 1120, South Africa"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:0824914894\" style=\"color:#ff5f20;text-decoration:underline\">082 491 4894</a> or email <a href=\"mailto:info@etec.co.za\" style=\"color:#ff5f20;text-decoration:underline\">info@etec.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:0824914894\" style=\"color:#ff5f20;text-decoration:underline;font-weight:bold\">082 491 4894</a>."}];
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  var _o=w.classList.contains('open');var _lg=document.getElementById('chatbot-btn-logo');if(_lg)_lg.style.display=_o?'none':'block';document.getElementById('chatbot-btn-close').style.display=_o?'block':'none';document.getElementById('chatbot-label').style.display=_o?'none':'block';document.body.classList.toggle('chat-open',_o);
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.textContent='Typing...';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function hideTyping(){
+  var t=document.getElementById('typing');
+  if(t)t.remove();
+}
+
+function findAnswer(q){
+  var ql=q.toLowerCase().split(/\s+/);
+  var best=null, bestScore=0;
+  for(var i=0;i<chatKB.length;i++){
+    var score=0;
+    var keys=chatKB[i].keywords;
+    for(var j=0;j<keys.length;j++){
+      for(var w=0;w<ql.length;w++){
+        if(ql[w]===keys[j] || ql[w].indexOf(keys[j])!==-1) score+=2;
+      }
+    }
+    if(score>bestScore){ bestScore=score; best=chatKB[i]; }
+  }
+  if(best && bestScore>0) return best.answer;
+  return "That\'s a great question! I might not have the full details on that, but our team can definitely help. Give us a call at 082 491 4894 or email info@etec.co.za and we\'ll get right back to you.";
+}
+
+function sendMsg(){
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  showTyping();
+  setTimeout(function(){
+    hideTyping();
+    addMsg('bot',findAnswer(q));
+  },800);
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+
+<script>
+(function(){
+  var b=document.body;
+  var sync=function(){ b.classList.toggle('overlay-open', b.style.overflow==='hidden'); };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(b, {attributes:true, attributeFilter:['style']});
+  }
+  sync();
+})();
+</script>
+
+</body>
+</html>
